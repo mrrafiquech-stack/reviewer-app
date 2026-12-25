@@ -1,0 +1,6 @@
+{
+  "name": "ClearCut",
+  "description": "Fast one-click image background remover with transparent, white, and custom color backgrounds, HD PNG download, and instant WhatsApp support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
